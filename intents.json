@@ -1,7 +1,7 @@
 {
     "intents": [{
             "tag": "greetings",
-            "patterns": ["hi there", "hello", "whatsup", "Hi how are you", "hi", "hey", "holla", "good morning", "good evening", "good afternoon", "Hi Primepal", "Hello Primepal", "Hey Primepal", "Greetings", "greetings", "hey there", "hiya", "yo", "yo!", "sup", "hiya!", "hi!", "hello!", "hey!"],
+            "patterns": ["hi there", "hello", "whatsup", "whats up", "Hi how are you", "hi", "hey", "holla", "good morning", "good evening", "good afternoon", "Hi Primepal", "Hello Primepal", "Hey Primepal", "Greetings", "greetings", "hey there", "hiya", "yo", "yo!", "sup", "hiya!", "hi!", "hello!", "hey!"],
             "responses": ["Good day! How can I help you?", "Hi there, how can I help you?", "Hello, how can I assist you?"],
             "context": [""]
         },
